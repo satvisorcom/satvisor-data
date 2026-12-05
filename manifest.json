@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T05:41:23.828Z",
+  "generatedAt": "2026-12-05T08:10:38.268Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-04T21:01:15.742Z",
@@ -19,7 +19,7 @@
       ]
     },
     "geo": {
-      "updatedAt": "2026-12-04T21:02:21.269Z",
+      "updatedAt": "2026-12-05T08:10:19.918Z",
       "count": 552,
       "tier": "warm",
       "formats": [
@@ -73,7 +73,7 @@
       ]
     },
     "satnogs": {
-      "updatedAt": "2026-12-04T21:02:25.773Z",
+      "updatedAt": "2026-12-05T08:10:24.248Z",
       "count": 622,
       "tier": "warm",
       "formats": [
@@ -253,8 +253,8 @@
       ]
     },
     "fengyun-1c-debris": {
-      "updatedAt": "2026-12-04T21:02:30.787Z",
-      "count": 1992,
+      "updatedAt": "2026-12-05T08:10:28.844Z",
+      "count": 1995,
       "tier": "warm",
       "formats": [
         "tle",
@@ -392,16 +392,15 @@
       ]
     },
     "weather": {
-      "updatedAt": "2026-12-04T21:01:42.462Z",
-      "count": 74,
+      "updatedAt": "2026-12-05T08:09:29.584Z",
+      "count": 75,
       "tier": "warm",
       "formats": [
-        "tle",
         "json"
       ]
     },
     "noaa": {
-      "updatedAt": "2026-12-04T21:01:46.577Z",
+      "updatedAt": "2026-12-05T08:09:47.367Z",
       "count": 0,
       "tier": "warm",
       "formats": [
@@ -410,7 +409,7 @@
       ]
     },
     "goes": {
-      "updatedAt": "2026-12-04T21:01:50.849Z",
+      "updatedAt": "2026-12-05T08:09:54.349Z",
       "count": 6,
       "tier": "warm",
       "formats": [
@@ -419,7 +418,7 @@
       ]
     },
     "iridium-NEXT": {
-      "updatedAt": "2026-12-04T21:01:56.549Z",
+      "updatedAt": "2026-12-05T08:09:58.568Z",
       "count": 80,
       "tier": "warm",
       "formats": [
@@ -428,7 +427,7 @@
       ]
     },
     "planet": {
-      "updatedAt": "2026-12-04T21:02:01.332Z",
+      "updatedAt": "2026-12-05T08:10:02.800Z",
       "count": 115,
       "tier": "warm",
       "formats": [
@@ -437,7 +436,7 @@
       ]
     },
     "spire": {
-      "updatedAt": "2026-12-04T21:02:05.565Z",
+      "updatedAt": "2026-12-05T08:10:07.079Z",
       "count": 72,
       "tier": "warm",
       "formats": [
@@ -446,7 +445,7 @@
       ]
     },
     "globalstar": {
-      "updatedAt": "2026-12-04T21:02:12.506Z",
+      "updatedAt": "2026-12-05T08:10:11.385Z",
       "count": 28,
       "tier": "warm",
       "formats": [
@@ -455,7 +454,7 @@
       ]
     },
     "orbcomm": {
-      "updatedAt": "2026-12-04T21:02:16.808Z",
+      "updatedAt": "2026-12-05T08:10:15.632Z",
       "count": 14,
       "tier": "warm",
       "formats": [
@@ -466,8 +465,8 @@
   },
   "special": {
     "gpz": {
-      "updatedAt": "2026-12-04T21:02:35.429Z",
-      "count": 859,
+      "updatedAt": "2026-12-05T08:10:33.409Z",
+      "count": 858,
       "tier": "warm",
       "formats": [
         "tle",
@@ -475,8 +474,8 @@
       ]
     },
     "gpz-plus": {
-      "updatedAt": "2026-12-04T21:02:40.128Z",
-      "count": 1720,
+      "updatedAt": "2026-12-05T08:10:38.268Z",
+      "count": 1719,
       "tier": "warm",
       "formats": [
         "tle",
