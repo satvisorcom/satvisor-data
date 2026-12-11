@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:59:34.197Z",
+  "generatedAt": "2026-12-11T05:11:58.024Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-10T23:12:22.404Z",
@@ -29,16 +29,15 @@
       ]
     },
     "intelsat": {
-      "updatedAt": "2026-12-10T02:07:38.930Z",
+      "updatedAt": "2026-12-11T05:08:08.641Z",
       "count": 54,
       "tier": "cold",
       "formats": [
-        "tle",
-        "json"
+        "tle"
       ]
     },
     "ses": {
-      "updatedAt": "2026-12-10T02:07:43.724Z",
+      "updatedAt": "2026-12-11T05:08:55.168Z",
       "count": 68,
       "tier": "cold",
       "formats": [
@@ -47,16 +46,15 @@
       ]
     },
     "eutelsat": {
-      "updatedAt": "2026-12-10T02:07:48.062Z",
+      "updatedAt": "2026-12-11T05:09:29.884Z",
       "count": 29,
       "tier": "cold",
       "formats": [
-        "tle",
         "json"
       ]
     },
     "telesat": {
-      "updatedAt": "2026-12-10T02:07:52.320Z",
+      "updatedAt": "2026-12-11T05:09:46.306Z",
       "count": 17,
       "tier": "cold",
       "formats": [
@@ -65,7 +63,7 @@
       ]
     },
     "amateur": {
-      "updatedAt": "2026-12-10T02:07:56.552Z",
+      "updatedAt": "2026-12-11T05:09:58.335Z",
       "count": 94,
       "tier": "cold",
       "formats": [
@@ -83,7 +81,7 @@
       ]
     },
     "cubesat": {
-      "updatedAt": "2026-12-10T02:08:00.912Z",
+      "updatedAt": "2026-12-11T05:10:02.805Z",
       "count": 85,
       "tier": "cold",
       "formats": [
@@ -92,8 +90,8 @@
       ]
     },
     "military": {
-      "updatedAt": "2026-12-10T02:08:05.315Z",
-      "count": 75,
+      "updatedAt": "2026-12-11T05:10:09.862Z",
+      "count": 74,
       "tier": "cold",
       "formats": [
         "tle",
@@ -101,7 +99,7 @@
       ]
     },
     "radar": {
-      "updatedAt": "2026-12-10T02:08:09.540Z",
+      "updatedAt": "2026-12-11T05:10:17.296Z",
       "count": 10,
       "tier": "cold",
       "formats": [
@@ -110,7 +108,7 @@
       ]
     },
     "science": {
-      "updatedAt": "2026-12-10T02:08:13.762Z",
+      "updatedAt": "2026-12-11T05:10:21.555Z",
       "count": 44,
       "tier": "cold",
       "formats": [
@@ -119,7 +117,7 @@
       ]
     },
     "geodetic": {
-      "updatedAt": "2026-12-10T02:08:18.092Z",
+      "updatedAt": "2026-12-11T05:10:25.819Z",
       "count": 10,
       "tier": "cold",
       "formats": [
@@ -128,7 +126,7 @@
       ]
     },
     "engineering": {
-      "updatedAt": "2026-12-10T02:08:22.326Z",
+      "updatedAt": "2026-12-11T05:10:32.842Z",
       "count": 37,
       "tier": "cold",
       "formats": [
@@ -137,7 +135,7 @@
       ]
     },
     "education": {
-      "updatedAt": "2026-12-10T02:08:27.353Z",
+      "updatedAt": "2026-12-11T05:10:37.064Z",
       "count": 6,
       "tier": "cold",
       "formats": [
@@ -146,7 +144,7 @@
       ]
     },
     "resource": {
-      "updatedAt": "2026-12-10T02:08:31.787Z",
+      "updatedAt": "2026-12-11T05:10:41.296Z",
       "count": 166,
       "tier": "cold",
       "formats": [
@@ -155,7 +153,7 @@
       ]
     },
     "sarsat": {
-      "updatedAt": "2026-12-10T02:08:38.136Z",
+      "updatedAt": "2026-12-11T05:10:50.011Z",
       "count": 83,
       "tier": "cold",
       "formats": [
@@ -164,7 +162,7 @@
       ]
     },
     "dmc": {
-      "updatedAt": "2026-12-10T02:08:42.354Z",
+      "updatedAt": "2026-12-11T05:11:01.891Z",
       "count": 9,
       "tier": "cold",
       "formats": [
@@ -173,7 +171,7 @@
       ]
     },
     "tdrss": {
-      "updatedAt": "2026-12-10T02:08:46.855Z",
+      "updatedAt": "2026-12-11T05:11:12.242Z",
       "count": 24,
       "tier": "cold",
       "formats": [
@@ -182,7 +180,7 @@
       ]
     },
     "argos": {
-      "updatedAt": "2026-12-10T02:08:51.063Z",
+      "updatedAt": "2026-12-11T05:11:16.512Z",
       "count": 30,
       "tier": "cold",
       "formats": [
@@ -191,7 +189,7 @@
       ]
     },
     "x-comm": {
-      "updatedAt": "2026-12-10T02:08:55.284Z",
+      "updatedAt": "2026-12-11T05:11:20.742Z",
       "count": 20,
       "tier": "cold",
       "formats": [
@@ -200,7 +198,7 @@
       ]
     },
     "other-comm": {
-      "updatedAt": "2026-12-10T02:08:59.518Z",
+      "updatedAt": "2026-12-11T05:11:25.013Z",
       "count": 28,
       "tier": "cold",
       "formats": [
@@ -209,7 +207,7 @@
       ]
     },
     "sbas": {
-      "updatedAt": "2026-12-10T02:09:03.747Z",
+      "updatedAt": "2026-12-11T05:11:29.348Z",
       "count": 21,
       "tier": "cold",
       "formats": [
@@ -218,7 +216,7 @@
       ]
     },
     "nnss": {
-      "updatedAt": "2026-12-10T02:09:08.440Z",
+      "updatedAt": "2026-12-11T05:11:33.949Z",
       "count": 18,
       "tier": "cold",
       "formats": [
@@ -227,7 +225,7 @@
       ]
     },
     "musson": {
-      "updatedAt": "2026-12-10T02:09:12.656Z",
+      "updatedAt": "2026-12-11T05:11:38.186Z",
       "count": 3,
       "tier": "cold",
       "formats": [
@@ -236,7 +234,7 @@
       ]
     },
     "other": {
-      "updatedAt": "2026-12-10T02:09:16.986Z",
+      "updatedAt": "2026-12-11T05:11:42.293Z",
       "count": 0,
       "tier": "cold",
       "formats": [
@@ -245,7 +243,7 @@
       ]
     },
     "cosmos-1408-debris": {
-      "updatedAt": "2026-12-10T02:09:21.341Z",
+      "updatedAt": "2026-12-11T05:11:46.816Z",
       "count": 2,
       "tier": "cold",
       "formats": [
@@ -263,7 +261,7 @@
       ]
     },
     "iridium-33-debris": {
-      "updatedAt": "2026-12-10T02:09:25.883Z",
+      "updatedAt": "2026-12-11T05:11:53.719Z",
       "count": 108,
       "tier": "cold",
       "formats": [
@@ -272,7 +270,7 @@
       ]
     },
     "cosmos-2251-debris": {
-      "updatedAt": "2026-12-10T02:09:30.830Z",
+      "updatedAt": "2026-12-11T05:11:58.024Z",
       "count": 582,
       "tier": "cold",
       "formats": [
