@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:36:16.347Z",
+  "generatedAt": "2026-12-14T20:24:47.764Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-14T14:34:56.514Z",
@@ -496,12 +496,12 @@
   },
   "catalog": {
     "satnogs": {
-      "updatedAt": "2026-12-07T14:40:33.675Z",
+      "updatedAt": "2026-12-14T20:24:46.453Z",
       "count": 2898
     },
     "stdmag": {
-      "updatedAt": "2026-12-07T14:40:34.803Z",
-      "count": 35674
+      "updatedAt": "2026-12-14T20:24:47.762Z",
+      "count": 35755
     }
   }
 }
