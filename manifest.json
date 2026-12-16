@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:18:01.312Z",
+  "generatedAt": "2026-12-16T22:03:59.711Z",
   "groups": {
     "stations": {
       "updatedAt": "2026-12-16T21:15:56.298Z",
@@ -281,8 +281,8 @@
       ]
     },
     "starlink": {
-      "updatedAt": "2026-12-10T06:02:05.770Z",
-      "count": 10554,
+      "updatedAt": "2026-12-16T22:00:37.496Z",
+      "count": 10540,
       "tier": "hot",
       "formats": [
         "tle"
@@ -316,11 +316,10 @@
       ]
     },
     "kuiper": {
-      "updatedAt": "2026-12-10T06:02:30.304Z",
-      "count": 391,
+      "updatedAt": "2026-12-16T22:03:16.668Z",
+      "count": 427,
       "tier": "hot",
       "formats": [
-        "tle",
         "json"
       ]
     },
